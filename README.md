@@ -10,5 +10,4 @@ For example, if a witness later retracts an accusation, can the NPC revise its t
 
 ## Earlier work
 
-- [AR/VR research](research/)
 - [Exploratory research and learning journal](archive/exploratory-phase/)
