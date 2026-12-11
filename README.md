@@ -1,24 +1,18 @@
-# Future AR/VR Technology
+# \# Independent Research — Spandan Wagh
 
-## Overview
+# 
 
-This repository documents my independent research into the future of augmented reality (AR), virtual reality (VR), artificial intelligence (AI), haptics, and their applications in competitive gaming.
+# \## Counterfactual Trigger Memory
 
-The goal is to understand current technologies, identify limitations, and explore ideas that could shape the next generation of immersive experiences.
+# 
 
-## Research Areas
+# Can a game character tell which memories it should keep separate before it forgets the details? This project studies whether testing a proposed memory merge against possible future evidence helps an NPC make better decisions under a fixed memory budget.
 
-- Augmented Reality (AR)
-- Virtual Reality (VR)
-- Artificial Intelligence
-- Haptics
-- Human-Computer Interaction
-- Competitive Gaming
-- Esports
+# 
 
-## Repository Structure
+# \[Read the Phase 1 research blueprint](counterfactual-trigger-memory/phase1-research-spec.md)
 
-- Research Journal
-- Paper Notes
-- Ideas
-- References
+# 
+
+# \## Earlier AR/VR research and learning journal
+
